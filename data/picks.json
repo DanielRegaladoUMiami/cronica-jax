@@ -1,0 +1,1228 @@
+{
+ "sport": "cfb",
+ "league": "College football",
+ "generated": "2027-01-02T13:47:02+00:00",
+ "season": 2026,
+ "week": 16,
+ "week_label": "Postseason",
+ "model": {
+  "name": "srs",
+  "label": "SRS (schedule-adjusted margin)",
+  "sigma_margin": 15.8079,
+  "sigma_total": 15.9577,
+  "accuracy": 0.7101,
+  "accuracy_big": 0.9039,
+  "big_margin": 14.0,
+  "mae_margin": 12.6359,
+  "mae_total": 12.5998,
+  "n_backtest": 814,
+  "calibration_error": 0.0209,
+  "training_games": 941
+ },
+ "rules": {
+  "edge_min": 0.05,
+  "kelly_fraction": 0.25,
+  "stake_cap": 0.02,
+  "gap_margin": 5.0,
+  "gap_total": 7.0,
+  "move_spread": 3.0,
+  "move_total": 4.0,
+  "min_games": 3
+ },
+ "evidence": {
+  "seasons": [
+   2021,
+   2022,
+   2026
+  ],
+  "ml": {
+   "PLAY": {
+    "n": 480,
+    "won": 174,
+    "lost": 306,
+    "push": 0,
+    "win_pct": 0.3625,
+    "units": -32.7918,
+    "roi": -0.0683,
+    "roi_error": 0.0646
+   },
+   "AVOID": {
+    "n": 833,
+    "won": 278,
+    "lost": 555,
+    "push": 0,
+    "win_pct": 0.3337,
+    "units": -28.7253,
+    "roi": -0.0345,
+    "roi_error": 0.0812
+   },
+   "PASS": {
+    "n": 1015,
+    "won": 488,
+    "lost": 527,
+    "push": 0,
+    "win_pct": 0.4808,
+    "units": -89.009,
+    "roi": -0.0877,
+    "roi_error": 0.0454
+   }
+  },
+  "spread": {
+   "PLAY": {
+    "n": 574,
+    "won": 276,
+    "lost": 290,
+    "push": 8,
+    "win_pct": 0.4876,
+    "units": -38.6772,
+    "roi": -0.0674,
+    "roi_error": 0.0396
+   },
+   "AVOID": {
+    "n": 992,
+    "won": 442,
+    "lost": 535,
+    "push": 15,
+    "win_pct": 0.4524,
+    "units": -133.5917,
+    "roi": -0.1347,
+    "roi_error": 0.03
+   },
+   "PASS": {
+    "n": 794,
+    "won": 378,
+    "lost": 404,
+    "push": 12,
+    "win_pct": 0.4834,
+    "units": -60.5089,
+    "roi": -0.0762,
+    "roi_error": 0.0336
+   }
+  },
+  "total": {
+   "PLAY": {
+    "n": 840,
+    "won": 426,
+    "lost": 411,
+    "push": 3,
+    "win_pct": 0.509,
+    "units": -23.279,
+    "roi": -0.0277,
+    "roi_error": 0.0329
+   },
+   "AVOID": {
+    "n": 615,
+    "won": 311,
+    "lost": 296,
+    "push": 8,
+    "win_pct": 0.5124,
+    "units": -13.1811,
+    "roi": -0.0214,
+    "roi_error": 0.0383
+   },
+   "PASS": {
+    "n": 905,
+    "won": 430,
+    "lost": 467,
+    "push": 8,
+    "win_pct": 0.4794,
+    "units": -76.688,
+    "roi": -0.0847,
+    "roi_error": 0.0316
+   }
+  },
+  "all": {
+   "PLAY": {
+    "n": 1894,
+    "won": 876,
+    "lost": 1007,
+    "push": 11,
+    "win_pct": 0.4652,
+    "units": -94.7479,
+    "roi": -0.05,
+    "roi_error": 0.025
+   },
+   "AVOID": {
+    "n": 2440,
+    "won": 1031,
+    "lost": 1386,
+    "push": 23,
+    "win_pct": 0.4266,
+    "units": -175.4981,
+    "roi": -0.0719,
+    "roi_error": 0.0318
+   },
+   "PASS": {
+    "n": 2714,
+    "won": 1296,
+    "lost": 1398,
+    "push": 20,
+    "win_pct": 0.4811,
+    "units": -226.2059,
+    "roi": -0.0833,
+    "roi_error": 0.0222
+   }
+  }
+ },
+ "warnings": [],
+ "games": [
+  {
+   "id": "401874432",
+   "date": "2027-01-02T17:00:00Z",
+   "status": "scheduled",
+   "neutral": true,
+   "on_my_list": false,
+   "away": {
+    "id": "201",
+    "name": "Oklahoma",
+    "abbr": "OU",
+    "color": "990000",
+    "alt_color": "ffffff",
+    "rank": 14,
+    "record": "8-4",
+    "fbs": true,
+    "rating": 12.9403,
+    "rating_rank": 19,
+    "games": 12
+   },
+   "home": {
+    "id": "275",
+    "name": "Wisconsin",
+    "abbr": "WIS",
+    "color": "a00000",
+    "alt_color": "ffffff",
+    "rank": 25,
+    "record": "8-4",
+    "fbs": true,
+    "rating": 10.1068,
+    "rating_rank": 27,
+    "games": 12
+   },
+   "notes": "",
+   "no_data": false,
+   "fcs": false,
+   "projection": {
+    "home": 17.347,
+    "away": 20.1805,
+    "margin": -2.8335,
+    "total": 37.5275,
+    "p_home": 0.4289,
+    "p_away": 0.5711,
+    "winner": "away",
+    "fair_ml_home": 133,
+    "fair_ml_away": -133,
+    "margin_without_last2": -3.8455,
+    "total_without_last2": 36.8755,
+    "home_margin_adj": 0.0,
+    "total_adj": 0.0
+   },
+   "market": {
+    "margin": -1.5,
+    "margin_gap": -1.3335,
+    "total_gap": -0.9725,
+    "spread_move": 4.0,
+    "total_move": 1.0,
+    "espn": {
+     "provider": "DraftKings",
+     "spread_home": 1.5,
+     "total": 38.5,
+     "ml_home": -105,
+     "ml_away": -115,
+     "spread_open": 5.5,
+     "total_open": 37.5
+    }
+   },
+   "ml": {
+    "home": {
+     "p_model": 0.4289,
+     "p_market": 0.4892,
+     "edge": -0.0603,
+     "odds": -105,
+     "source": "espn",
+     "ev": -0.1627,
+     "stable": null,
+     "kelly": 0.0,
+     "stake": 0.0,
+     "label": "PASS",
+     "reasons": []
+    },
+    "away": {
+     "p_model": 0.5711,
+     "p_market": 0.5108,
+     "edge": 0.0603,
+     "odds": -115,
+     "source": "espn",
+     "ev": 0.0678,
+     "stable": true,
+     "kelly": 0.0,
+     "stake": 0.0,
+     "label": "AVOID",
+     "reasons": [
+      "the line moved 4.0 pts against this side since it opened"
+     ]
+    },
+    "pick": "away",
+    "devig": {
+     "method": "two_sided",
+     "source": "espn"
+    }
+   },
+   "spread": {
+    "home": {
+     "p_model": 0.4664,
+     "p_market": 0.5174,
+     "edge": -0.051,
+     "odds": -118,
+     "source": "espn",
+     "ev": -0.1384,
+     "stable": null,
+     "kelly": 0.0,
+     "stake": 0.0,
+     "label": "PASS",
+     "reasons": []
+    },
+    "away": {
+     "p_model": 0.5336,
+     "p_market": 0.4826,
+     "edge": 0.051,
+     "odds": -102,
+     "source": "espn",
+     "ev": 0.0568,
+     "stable": true,
+     "kelly": 0.0,
+     "stake": 0.0,
+     "label": "AVOID",
+     "reasons": [
+      "the line moved 4.0 pts against this side since it opened"
+     ]
+    },
+    "pick": "away",
+    "home_line": 1.5,
+    "line_source": "espn",
+    "devig": {
+     "method": "two_sided",
+     "source": "espn"
+    }
+   },
+   "total": {
+    "over": {
+     "p_model": 0.4757,
+     "p_market": 0.4892,
+     "edge": -0.0135,
+     "odds": -105,
+     "source": "espn",
+     "ev": -0.0712,
+     "stable": null,
+     "kelly": 0.0,
+     "stake": 0.0,
+     "label": "PASS",
+     "reasons": []
+    },
+    "under": {
+     "p_model": 0.5243,
+     "p_market": 0.5108,
+     "edge": 0.0135,
+     "odds": -115,
+     "source": "espn",
+     "ev": -0.0198,
+     "stable": true,
+     "kelly": 0.0,
+     "stake": 0.0,
+     "label": "PASS",
+     "reasons": []
+    },
+    "pick": "under",
+    "line": 38.5,
+    "line_source": "espn",
+    "devig": {
+     "method": "two_sided",
+     "source": "espn"
+    }
+   },
+   "price_notes": [],
+   "alerts": [
+    "the line moved 4.0 pts toward Wisconsin since it opened"
+   ]
+  },
+  {
+   "id": "401874321",
+   "date": "2027-01-02T21:00:00Z",
+   "status": "scheduled",
+   "neutral": true,
+   "on_my_list": false,
+   "away": {
+    "id": "251",
+    "name": "Texas",
+    "abbr": "TEX",
+    "color": "af5c37",
+    "alt_color": "ffffff",
+    "rank": 5,
+    "record": "11-3",
+    "fbs": true,
+    "rating": 22.4346,
+    "rating_rank": 4,
+    "games": 14
+   },
+   "home": {
+    "id": "154",
+    "name": "Wake Forest",
+    "abbr": "WAKE",
+    "color": "2c2a29",
+    "alt_color": "2c2a29",
+    "rank": 4,
+    "record": "12-1",
+    "fbs": true,
+    "rating": 18.6542,
+    "rating_rank": 10,
+    "games": 13
+   },
+   "notes": "",
+   "no_data": false,
+   "fcs": false,
+   "projection": {
+    "home": 23.6569,
+    "away": 27.4374,
+    "margin": -3.7805,
+    "total": 51.0943,
+    "p_home": 0.4055,
+    "p_away": 0.5945,
+    "winner": "away",
+    "fair_ml_home": 147,
+    "fair_ml_away": -147,
+    "margin_without_last2": -5.194,
+    "total_without_last2": 51.0657,
+    "home_margin_adj": 0.0,
+    "total_adj": 0.0
+   },
+   "market": {
+    "margin": -3.5,
+    "margin_gap": -0.2805,
+    "total_gap": 1.5943,
+    "spread_move": -0.0,
+    "total_move": -2.0,
+    "espn": {
+     "provider": "DraftKings",
+     "spread_home": 3.5,
+     "total": 49.5,
+     "ml_home": 154,
+     "ml_away": -185,
+     "spread_open": 3.5,
+     "total_open": 51.5
+    }
+   },
+   "ml": {
+    "home": {
+     "p_model": 0.4055,
+     "p_market": 0.3775,
+     "edge": 0.028,
+     "odds": 154,
+     "source": "espn",
+     "ev": 0.03,
+     "stable": false,
+     "kelly": 0.0,
+     "stake": 0.0,
+     "label": "PASS",
+     "reasons": []
+    },
+    "away": {
+     "p_model": 0.5945,
+     "p_market": 0.6225,
+     "edge": -0.028,
+     "odds": -185,
+     "source": "espn",
+     "ev": -0.0841,
+     "stable": null,
+     "kelly": 0.0,
+     "stake": 0.0,
+     "label": "PASS",
+     "reasons": []
+    },
+    "pick": "home",
+    "devig": {
+     "method": "two_sided",
+     "source": "espn"
+    }
+   },
+   "spread": {
+    "home": {
+     "p_model": 0.4929,
+     "p_market": 0.5174,
+     "edge": -0.0244,
+     "odds": -118,
+     "source": "espn",
+     "ev": -0.0893,
+     "stable": null,
+     "kelly": 0.0,
+     "stake": 0.0,
+     "label": "PASS",
+     "reasons": []
+    },
+    "away": {
+     "p_model": 0.5071,
+     "p_market": 0.4826,
+     "edge": 0.0244,
+     "odds": -102,
+     "source": "espn",
+     "ev": 0.0042,
+     "stable": true,
+     "kelly": 0.0,
+     "stake": 0.0,
+     "label": "PASS",
+     "reasons": []
+    },
+    "pick": "away",
+    "home_line": 3.5,
+    "line_source": "espn",
+    "devig": {
+     "method": "two_sided",
+     "source": "espn"
+    }
+   },
+   "total": {
+    "over": {
+     "p_model": 0.5398,
+     "p_market": 0.5043,
+     "edge": 0.0355,
+     "odds": -112,
+     "source": "espn",
+     "ev": 0.0217,
+     "stable": true,
+     "kelly": 0.0,
+     "stake": 0.0,
+     "label": "PASS",
+     "reasons": []
+    },
+    "under": {
+     "p_model": 0.4602,
+     "p_market": 0.4957,
+     "edge": -0.0355,
+     "odds": -108,
+     "source": "espn",
+     "ev": -0.1137,
+     "stable": null,
+     "kelly": 0.0,
+     "stake": 0.0,
+     "label": "PASS",
+     "reasons": []
+    },
+    "pick": "over",
+    "line": 49.5,
+    "line_source": "espn",
+    "devig": {
+     "method": "two_sided",
+     "source": "espn"
+    }
+   },
+   "price_notes": [],
+   "alerts": []
+  },
+  {
+   "id": "401874433",
+   "date": "2027-01-02T21:00:00Z",
+   "status": "scheduled",
+   "neutral": true,
+   "on_my_list": false,
+   "away": {
+    "id": "235",
+    "name": "Memphis",
+    "abbr": "MEM",
+    "color": "004991",
+    "alt_color": "8e908f",
+    "rank": null,
+    "record": "8-4",
+    "fbs": true,
+    "rating": 2.1279,
+    "rating_rank": 54,
+    "games": 12
+   },
+   "home": {
+    "id": "2348",
+    "name": "Louisiana Tech",
+    "abbr": "LT",
+    "color": "003087",
+    "alt_color": "cb333b",
+    "rank": null,
+    "record": "9-4",
+    "fbs": true,
+    "rating": 0.311,
+    "rating_rank": 63,
+    "games": 13
+   },
+   "notes": "",
+   "no_data": false,
+   "fcs": false,
+   "projection": {
+    "home": 30.0364,
+    "away": 31.8533,
+    "margin": -1.8169,
+    "total": 61.8897,
+    "p_home": 0.4542,
+    "p_away": 0.5458,
+    "winner": "away",
+    "fair_ml_home": 120,
+    "fair_ml_away": -120,
+    "margin_without_last2": -0.3511,
+    "total_without_last2": 61.1972,
+    "home_margin_adj": 0.0,
+    "total_adj": 0.0
+   },
+   "market": {
+    "margin": -13.5,
+    "margin_gap": 11.6831,
+    "total_gap": 7.3897,
+    "spread_move": -16.0,
+    "total_move": -5.0,
+    "espn": {
+     "provider": "DraftKings",
+     "spread_home": 13.5,
+     "total": 54.5,
+     "ml_home": 390,
+     "ml_away": -520,
+     "spread_open": -2.5,
+     "total_open": 59.5
+    }
+   },
+   "ml": {
+    "home": {
+     "p_model": 0.4542,
+     "p_market": 0.1957,
+     "edge": 0.2585,
+     "odds": 390,
+     "source": "espn",
+     "ev": 1.2258,
+     "stable": true,
+     "kelly": 0.0,
+     "stake": 0.0,
+     "label": "AVOID",
+     "reasons": [
+      "the market disagrees: the model is 11.7 pts off the spread",
+      "the line moved 16.0 pts against this side since it opened"
+     ]
+    },
+    "away": {
+     "p_model": 0.5458,
+     "p_market": 0.8043,
+     "edge": -0.2585,
+     "odds": -520,
+     "source": "espn",
+     "ev": -0.3493,
+     "stable": null,
+     "kelly": 0.0,
+     "stake": 0.0,
+     "label": "PASS",
+     "reasons": []
+    },
+    "pick": "home",
+    "devig": {
+     "method": "two_sided",
+     "source": "espn"
+    }
+   },
+   "spread": {
+    "home": {
+     "p_model": 0.7701,
+     "p_market": 0.4892,
+     "edge": 0.2809,
+     "odds": -105,
+     "source": "espn",
+     "ev": 0.5035,
+     "stable": true,
+     "kelly": 0.0,
+     "stake": 0.0,
+     "label": "AVOID",
+     "reasons": [
+      "the market disagrees: the model is 11.7 pts off the spread",
+      "the line moved 16.0 pts against this side since it opened"
+     ]
+    },
+    "away": {
+     "p_model": 0.2299,
+     "p_market": 0.5108,
+     "edge": -0.2809,
+     "odds": -115,
+     "source": "espn",
+     "ev": -0.5701,
+     "stable": null,
+     "kelly": 0.0,
+     "stake": 0.0,
+     "label": "PASS",
+     "reasons": []
+    },
+    "pick": "home",
+    "home_line": 13.5,
+    "line_source": "espn",
+    "devig": {
+     "method": "two_sided",
+     "source": "espn"
+    }
+   },
+   "total": {
+    "over": {
+     "p_model": 0.6783,
+     "p_market": 0.5,
+     "edge": 0.1783,
+     "odds": -110,
+     "source": "espn",
+     "ev": 0.295,
+     "stable": true,
+     "kelly": 0.0,
+     "stake": 0.0,
+     "label": "AVOID",
+     "reasons": [
+      "the market disagrees: the model is 7.4 pts off the total",
+      "the total moved 5.0 pts against this side since it opened (weather or injuries?)"
+     ]
+    },
+    "under": {
+     "p_model": 0.3217,
+     "p_market": 0.5,
+     "edge": -0.1783,
+     "odds": -110,
+     "source": "espn",
+     "ev": -0.3859,
+     "stable": null,
+     "kelly": 0.0,
+     "stake": 0.0,
+     "label": "PASS",
+     "reasons": []
+    },
+    "pick": "over",
+    "line": 54.5,
+    "line_source": "espn",
+    "devig": {
+     "method": "two_sided",
+     "source": "espn"
+    }
+   },
+   "price_notes": [],
+   "alerts": [
+    "the line moved 16.0 pts toward Memphis since it opened",
+    "the total dropped 5.0 pts since it opened (weather or injuries?)",
+    "the model is 11.7 pts away from the market spread"
+   ]
+  },
+  {
+   "id": "401923399",
+   "date": "2027-01-02T21:30:00Z",
+   "status": "scheduled",
+   "neutral": true,
+   "on_my_list": false,
+   "away": {
+    "id": "195",
+    "name": "Ohio",
+    "abbr": "OHIO",
+    "color": "154734",
+    "alt_color": "ffffff",
+    "rank": null,
+    "record": "8-4",
+    "fbs": true,
+    "rating": -7.209,
+    "rating_rank": 98,
+    "games": 12
+   },
+   "home": {
+    "id": "2449",
+    "name": "North Dakota State",
+    "abbr": "NDSU",
+    "color": "01402A",
+    "alt_color": "ffffff",
+    "rank": null,
+    "record": "10-3",
+    "fbs": true,
+    "rating": -0.0065,
+    "rating_rank": 66,
+    "games": 13
+   },
+   "notes": "",
+   "no_data": false,
+   "fcs": false,
+   "projection": {
+    "home": 28.3551,
+    "away": 21.1526,
+    "margin": 7.2025,
+    "total": 49.5078,
+    "p_home": 0.6757,
+    "p_away": 0.3243,
+    "winner": "home",
+    "fair_ml_home": -208,
+    "fair_ml_away": 208,
+    "margin_without_last2": 6.2259,
+    "total_without_last2": 46.6183,
+    "home_margin_adj": 0.0,
+    "total_adj": 0.0
+   },
+   "market": {
+    "margin": 10.0,
+    "margin_gap": -2.7975,
+    "total_gap": 6.0078,
+    "spread_move": -0.0,
+    "total_move": -1.0,
+    "espn": {
+     "provider": "DraftKings",
+     "spread_home": -10.0,
+     "total": 43.5,
+     "ml_home": -410,
+     "ml_away": 320,
+     "spread_open": -10.0,
+     "total_open": 44.5
+    }
+   },
+   "ml": {
+    "home": {
+     "p_model": 0.6757,
+     "p_market": 0.7715,
+     "edge": -0.0958,
+     "odds": -410,
+     "source": "espn",
+     "ev": -0.1595,
+     "stable": null,
+     "kelly": 0.0,
+     "stake": 0.0,
+     "label": "PASS",
+     "reasons": []
+    },
+    "away": {
+     "p_model": 0.3243,
+     "p_market": 0.2285,
+     "edge": 0.0958,
+     "odds": 320,
+     "source": "espn",
+     "ev": 0.3622,
+     "stable": true,
+     "kelly": 0.1132,
+     "stake": 0.02,
+     "label": "PLAY",
+     "reasons": []
+    },
+    "pick": "away",
+    "devig": {
+     "method": "two_sided",
+     "source": "espn"
+    }
+   },
+   "spread": {
+    "home": {
+     "p_model": 0.4298,
+     "p_market": 0.5043,
+     "edge": -0.0746,
+     "odds": -112,
+     "source": "espn",
+     "ev": -0.1865,
+     "stable": null,
+     "kelly": 0.0,
+     "stake": 0.0,
+     "label": "PASS",
+     "reasons": []
+    },
+    "away": {
+     "p_model": 0.5702,
+     "p_market": 0.4957,
+     "edge": 0.0746,
+     "odds": -108,
+     "source": "espn",
+     "ev": 0.0982,
+     "stable": true,
+     "kelly": 0.1061,
+     "stake": 0.02,
+     "label": "PLAY",
+     "reasons": []
+    },
+    "pick": "away",
+    "home_line": -10.0,
+    "line_source": "espn",
+    "devig": {
+     "method": "two_sided",
+     "source": "espn"
+    }
+   },
+   "total": {
+    "over": {
+     "p_model": 0.6467,
+     "p_market": 0.5043,
+     "edge": 0.1424,
+     "odds": -112,
+     "source": "espn",
+     "ev": 0.2242,
+     "stable": true,
+     "kelly": 0.251,
+     "stake": 0.02,
+     "label": "PLAY",
+     "reasons": []
+    },
+    "under": {
+     "p_model": 0.3533,
+     "p_market": 0.4957,
+     "edge": -0.1424,
+     "odds": -108,
+     "source": "espn",
+     "ev": -0.3196,
+     "stable": null,
+     "kelly": 0.0,
+     "stake": 0.0,
+     "label": "PASS",
+     "reasons": []
+    },
+    "pick": "over",
+    "line": 43.5,
+    "line_source": "espn",
+    "devig": {
+     "method": "two_sided",
+     "source": "espn"
+    }
+   },
+   "price_notes": [],
+   "alerts": []
+  },
+  {
+   "id": "401874395",
+   "date": "2027-01-03T00:50:00Z",
+   "status": "scheduled",
+   "neutral": true,
+   "on_my_list": false,
+   "away": {
+    "id": "66",
+    "name": "Iowa State",
+    "abbr": "ISU",
+    "color": "ae192d",
+    "alt_color": "ffc72a",
+    "rank": null,
+    "record": "6-6",
+    "fbs": true,
+    "rating": 4.8028,
+    "rating_rank": 45,
+    "games": 12
+   },
+   "home": {
+    "id": "99",
+    "name": "LSU",
+    "abbr": "LSU",
+    "color": "461d76",
+    "alt_color": "fdd023",
+    "rank": null,
+    "record": "7-5",
+    "fbs": true,
+    "rating": 18.61,
+    "rating_rank": 11,
+    "games": 12
+   },
+   "notes": "",
+   "no_data": false,
+   "fcs": false,
+   "projection": {
+    "home": 33.2001,
+    "away": 19.3929,
+    "margin": 13.8072,
+    "total": 52.593,
+    "p_home": 0.8088,
+    "p_away": 0.1912,
+    "winner": "home",
+    "fair_ml_home": -423,
+    "fair_ml_away": 423,
+    "margin_without_last2": 12.9297,
+    "total_without_last2": 53.1569,
+    "home_margin_adj": 0.0,
+    "total_adj": 0.0
+   },
+   "market": {
+    "margin": 6.5,
+    "margin_gap": 7.3072,
+    "total_gap": -0.907,
+    "spread_move": -0.0,
+    "total_move": 1.0,
+    "espn": {
+     "provider": "DraftKings",
+     "spread_home": -6.5,
+     "total": 53.5,
+     "ml_home": -258,
+     "ml_away": 210,
+     "spread_open": -6.5,
+     "total_open": 52.5
+    }
+   },
+   "ml": {
+    "home": {
+     "p_model": 0.8088,
+     "p_market": 0.6908,
+     "edge": 0.118,
+     "odds": -258,
+     "source": "espn",
+     "ev": 0.1223,
+     "stable": true,
+     "kelly": 0.0,
+     "stake": 0.0,
+     "label": "AVOID",
+     "reasons": [
+      "the market disagrees: the model is 7.3 pts off the spread"
+     ]
+    },
+    "away": {
+     "p_model": 0.1912,
+     "p_market": 0.3092,
+     "edge": -0.118,
+     "odds": 210,
+     "source": "espn",
+     "ev": -0.4072,
+     "stable": null,
+     "kelly": 0.0,
+     "stake": 0.0,
+     "label": "PASS",
+     "reasons": []
+    },
+    "pick": "home",
+    "devig": {
+     "method": "two_sided",
+     "source": "espn"
+    }
+   },
+   "spread": {
+    "home": {
+     "p_model": 0.678,
+     "p_market": 0.5043,
+     "edge": 0.1737,
+     "odds": -112,
+     "source": "espn",
+     "ev": 0.2834,
+     "stable": true,
+     "kelly": 0.0,
+     "stake": 0.0,
+     "label": "AVOID",
+     "reasons": [
+      "the market disagrees: the model is 7.3 pts off the spread"
+     ]
+    },
+    "away": {
+     "p_model": 0.322,
+     "p_market": 0.4957,
+     "edge": -0.1737,
+     "odds": -108,
+     "source": "espn",
+     "ev": -0.3799,
+     "stable": null,
+     "kelly": 0.0,
+     "stake": 0.0,
+     "label": "PASS",
+     "reasons": []
+    },
+    "pick": "home",
+    "home_line": -6.5,
+    "line_source": "espn",
+    "devig": {
+     "method": "two_sided",
+     "source": "espn"
+    }
+   },
+   "total": {
+    "over": {
+     "p_model": 0.4773,
+     "p_market": 0.4892,
+     "edge": -0.0118,
+     "odds": -105,
+     "source": "espn",
+     "ev": -0.0681,
+     "stable": null,
+     "kelly": 0.0,
+     "stake": 0.0,
+     "label": "PASS",
+     "reasons": []
+    },
+    "under": {
+     "p_model": 0.5227,
+     "p_market": 0.5108,
+     "edge": 0.0118,
+     "odds": -115,
+     "source": "espn",
+     "ev": -0.0228,
+     "stable": false,
+     "kelly": 0.0,
+     "stake": 0.0,
+     "label": "PASS",
+     "reasons": []
+    },
+    "pick": "under",
+    "line": 53.5,
+    "line_source": "espn",
+    "devig": {
+     "method": "two_sided",
+     "source": "espn"
+    }
+   },
+   "price_notes": [],
+   "alerts": [
+    "the model is 7.3 pts away from the market spread"
+   ]
+  },
+  {
+   "id": "401874301",
+   "date": "2027-01-16T00:30:00Z",
+   "status": "scheduled",
+   "neutral": true,
+   "on_my_list": false,
+   "away": {
+    "id": "87",
+    "name": "Notre Dame",
+    "abbr": "ND",
+    "color": "062340",
+    "alt_color": "c99700",
+    "rank": 3,
+    "record": "12-1",
+    "fbs": true,
+    "rating": 26.5934,
+    "rating_rank": 2,
+    "games": 13
+   },
+   "home": {
+    "id": "254",
+    "name": "Utah",
+    "abbr": "UTAH",
+    "color": "be0000",
+    "alt_color": "ffffff",
+    "rank": 2,
+    "record": "14-0",
+    "fbs": true,
+    "rating": 20.8481,
+    "rating_rank": 6,
+    "games": 14
+   },
+   "notes": "",
+   "no_data": false,
+   "fcs": false,
+   "projection": {
+    "home": 25.6873,
+    "away": 31.4326,
+    "margin": -5.7454,
+    "total": 57.1199,
+    "p_home": 0.3581,
+    "p_away": 0.6419,
+    "winner": "away",
+    "fair_ml_home": 179,
+    "fair_ml_away": -179,
+    "margin_without_last2": -5.7722,
+    "total_without_last2": 56.082,
+    "home_margin_adj": 0.0,
+    "total_adj": 0.0
+   },
+   "market": {
+    "margin": -6.0,
+    "margin_gap": 0.2546,
+    "total_gap": 0.6199,
+    "spread_move": 1.0,
+    "total_move": 0.0,
+    "espn": {
+     "provider": "DraftKings",
+     "spread_home": 6.0,
+     "total": 56.5,
+     "ml_home": 180,
+     "ml_away": -218,
+     "spread_open": 7.0,
+     "total_open": 56.5
+    }
+   },
+   "ml": {
+    "home": {
+     "p_model": 0.3581,
+     "p_market": 0.3425,
+     "edge": 0.0156,
+     "odds": 180,
+     "source": "espn",
+     "ev": 0.0028,
+     "stable": true,
+     "kelly": 0.0,
+     "stake": 0.0,
+     "label": "PASS",
+     "reasons": []
+    },
+    "away": {
+     "p_model": 0.6419,
+     "p_market": 0.6575,
+     "edge": -0.0156,
+     "odds": -218,
+     "source": "espn",
+     "ev": -0.0637,
+     "stable": null,
+     "kelly": 0.0,
+     "stake": 0.0,
+     "label": "PASS",
+     "reasons": []
+    },
+    "pick": "home",
+    "devig": {
+     "method": "two_sided",
+     "source": "espn"
+    }
+   },
+   "spread": {
+    "home": {
+     "p_model": 0.5064,
+     "p_market": 0.5,
+     "edge": 0.0064,
+     "odds": -110,
+     "source": "espn",
+     "ev": -0.0332,
+     "stable": true,
+     "kelly": 0.0,
+     "stake": 0.0,
+     "label": "PASS",
+     "reasons": []
+    },
+    "away": {
+     "p_model": 0.4936,
+     "p_market": 0.5,
+     "edge": -0.0064,
+     "odds": -110,
+     "source": "espn",
+     "ev": -0.0577,
+     "stable": null,
+     "kelly": 0.0,
+     "stake": 0.0,
+     "label": "PASS",
+     "reasons": []
+    },
+    "pick": "home",
+    "home_line": 6.0,
+    "line_source": "espn",
+    "devig": {
+     "method": "two_sided",
+     "source": "espn"
+    }
+   },
+   "total": {
+    "over": {
+     "p_model": 0.5155,
+     "p_market": 0.5108,
+     "edge": 0.0047,
+     "odds": -115,
+     "source": "espn",
+     "ev": -0.0363,
+     "stable": false,
+     "kelly": 0.0,
+     "stake": 0.0,
+     "label": "PASS",
+     "reasons": []
+    },
+    "under": {
+     "p_model": 0.4845,
+     "p_market": 0.4892,
+     "edge": -0.0047,
+     "odds": -105,
+     "source": "espn",
+     "ev": -0.0541,
+     "stable": null,
+     "kelly": 0.0,
+     "stake": 0.0,
+     "label": "PASS",
+     "reasons": []
+    },
+    "pick": "over",
+    "line": 56.5,
+    "line_source": "espn",
+    "devig": {
+     "method": "two_sided",
+     "source": "espn"
+    }
+   },
+   "price_notes": [],
+   "alerts": []
+  }
+ ],
+ "parlays": []
+}

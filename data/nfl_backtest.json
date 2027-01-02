@@ -1,0 +1,825 @@
+{
+ "sport": "nfl",
+ "league": "NFL",
+ "generated": "2027-01-02T13:47:04+00:00",
+ "season": 2026,
+ "big_margin": 7.0,
+ "selected": "srs",
+ "selected_label": "SRS (schedule-adjusted margin)",
+ "tuned_on": "2022-2025",
+ "history_seasons": [
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "comparison": [
+  {
+   "model": "baseline",
+   "label": "Baseline (points vs opponent win %)",
+   "selected": false,
+   "current": {
+    "n": 241,
+    "accuracy": 0.636,
+    "accuracy_big": 0.7222,
+    "n_big": 72,
+    "big_margin": 7.0,
+    "mae_margin": 10.0329,
+    "rmse_margin": 13.12,
+    "bias_margin": -0.9206,
+    "mae_total": 11.6759,
+    "rmse_total": 14.5515,
+    "bias_total": 0.9566,
+    "brier": 0.2231
+   },
+   "current_with_fcs": {
+    "n": 241,
+    "accuracy": 0.636,
+    "accuracy_big": 0.7222,
+    "n_big": 72,
+    "big_margin": 7.0,
+    "mae_margin": 10.0329,
+    "rmse_margin": 13.12,
+    "bias_margin": -0.9206,
+    "mae_total": 11.6759,
+    "rmse_total": 14.5515,
+    "bias_total": 0.9566,
+    "brier": 0.2231
+   },
+   "history": {
+    "n": 1139,
+    "accuracy": 0.6188,
+    "accuracy_big": 0.7143,
+    "n_big": 343,
+    "big_margin": 7.0,
+    "mae_margin": 10.3535,
+    "rmse_margin": 13.2849,
+    "bias_margin": -0.6909,
+    "mae_total": 10.849,
+    "rmse_total": 13.7565,
+    "bias_total": 0.1639,
+    "brier": 0.2308
+   }
+  },
+  {
+   "model": "srs",
+   "label": "SRS (schedule-adjusted margin)",
+   "selected": true,
+   "current": {
+    "n": 241,
+    "accuracy": 0.636,
+    "accuracy_big": 0.8889,
+    "n_big": 45,
+    "big_margin": 7.0,
+    "mae_margin": 9.5887,
+    "rmse_margin": 12.4837,
+    "bias_margin": 0.2216,
+    "mae_total": 11.1342,
+    "rmse_total": 13.9238,
+    "bias_total": 0.3912,
+    "brier": 0.2153
+   },
+   "current_with_fcs": {
+    "n": 241,
+    "accuracy": 0.636,
+    "accuracy_big": 0.8889,
+    "n_big": 45,
+    "big_margin": 7.0,
+    "mae_margin": 9.5887,
+    "rmse_margin": 12.4837,
+    "bias_margin": 0.2216,
+    "mae_total": 11.1342,
+    "rmse_total": 13.9238,
+    "bias_total": 0.3912,
+    "brier": 0.2153
+   },
+   "history": {
+    "n": 1139,
+    "accuracy": 0.6329,
+    "accuracy_big": 0.7581,
+    "n_big": 215,
+    "big_margin": 7.0,
+    "mae_margin": 9.9944,
+    "rmse_margin": 12.8987,
+    "bias_margin": -0.219,
+    "mae_total": 10.513,
+    "rmse_total": 13.3704,
+    "bias_total": -0.1733,
+    "brier": 0.2239
+   }
+  },
+  {
+   "model": "elo",
+   "label": "Elo with margin of victory",
+   "selected": false,
+   "current": {
+    "n": 241,
+    "accuracy": 0.6318,
+    "accuracy_big": 0.92,
+    "n_big": 50,
+    "big_margin": 7.0,
+    "mae_margin": 9.5399,
+    "rmse_margin": 12.4056,
+    "bias_margin": 1.0913,
+    "mae_total": null,
+    "rmse_total": null,
+    "bias_total": null,
+    "brier": 0.213
+   },
+   "current_with_fcs": {
+    "n": 241,
+    "accuracy": 0.6318,
+    "accuracy_big": 0.92,
+    "n_big": 50,
+    "big_margin": 7.0,
+    "mae_margin": 9.5399,
+    "rmse_margin": 12.4056,
+    "bias_margin": 1.0913,
+    "mae_total": null,
+    "rmse_total": null,
+    "bias_total": null,
+    "brier": 0.213
+   },
+   "history": {
+    "n": 1139,
+    "accuracy": 0.6408,
+    "accuracy_big": 0.78,
+    "n_big": 250,
+    "big_margin": 7.0,
+    "mae_margin": 9.9239,
+    "rmse_margin": 12.8601,
+    "bias_margin": -0.0383,
+    "mae_total": null,
+    "rmse_total": null,
+    "bias_total": null,
+    "brier": 0.2214
+   }
+  },
+  {
+   "model": "blend",
+   "label": "SRS + Elo blend",
+   "selected": false,
+   "current": {
+    "n": 241,
+    "accuracy": 0.6276,
+    "accuracy_big": 0.9091,
+    "n_big": 44,
+    "big_margin": 7.0,
+    "mae_margin": 9.5291,
+    "rmse_margin": 12.3986,
+    "bias_margin": 0.8041,
+    "mae_total": 11.1342,
+    "rmse_total": 13.9238,
+    "bias_total": 0.3912,
+    "brier": 0.213
+   },
+   "current_with_fcs": {
+    "n": 241,
+    "accuracy": 0.6276,
+    "accuracy_big": 0.9091,
+    "n_big": 44,
+    "big_margin": 7.0,
+    "mae_margin": 9.5291,
+    "rmse_margin": 12.3986,
+    "bias_margin": 0.8041,
+    "mae_total": 11.1342,
+    "rmse_total": 13.9238,
+    "bias_total": 0.3912,
+    "brier": 0.213
+   },
+   "history": {
+    "n": 1139,
+    "accuracy": 0.6338,
+    "accuracy_big": 0.7915,
+    "n_big": 235,
+    "big_margin": 7.0,
+    "mae_margin": 9.9229,
+    "rmse_margin": 12.8477,
+    "bias_margin": -0.098,
+    "mae_total": 10.513,
+    "rmse_total": 13.3704,
+    "bias_total": -0.1733,
+    "brier": 0.2217
+   }
+  }
+ ],
+ "market": {
+  "n": 241,
+  "mae_margin": 9.2012,
+  "accuracy": 0.6846,
+  "mae_total": 10.4129,
+  "model_mae_margin": 9.5887,
+  "model_mae_total": 11.1342
+ },
+ "weeks": [
+  {
+   "week": 1,
+   "n": 16,
+   "accuracy": 0.6875,
+   "mae_margin": 12.0504,
+   "mae_total": 12.4823,
+   "plays": 0,
+   "won": 0,
+   "lost": 0,
+   "units": 0.0,
+   "cumulative": 0.0
+  },
+  {
+   "week": 2,
+   "n": 16,
+   "accuracy": 0.5625,
+   "mae_margin": 12.841,
+   "mae_total": 11.9779,
+   "plays": 0,
+   "won": 0,
+   "lost": 0,
+   "units": 0.0,
+   "cumulative": 0.0
+  },
+  {
+   "week": 3,
+   "n": 16,
+   "accuracy": 0.5625,
+   "mae_margin": 8.1687,
+   "mae_total": 11.4499,
+   "plays": 0,
+   "won": 0,
+   "lost": 0,
+   "units": 0.0,
+   "cumulative": 0.0
+  },
+  {
+   "week": 4,
+   "n": 16,
+   "accuracy": 0.625,
+   "mae_margin": 6.5324,
+   "mae_total": 11.1821,
+   "plays": 11,
+   "won": 7,
+   "lost": 3,
+   "units": 3.9058,
+   "cumulative": 3.9058
+  },
+  {
+   "week": 5,
+   "n": 15,
+   "accuracy": 0.6429,
+   "mae_margin": 10.2691,
+   "mae_total": 10.2806,
+   "plays": 12,
+   "won": 3,
+   "lost": 9,
+   "units": -5.1904,
+   "cumulative": -1.2846
+  },
+  {
+   "week": 6,
+   "n": 14,
+   "accuracy": 0.4286,
+   "mae_margin": 7.6572,
+   "mae_total": 11.4329,
+   "plays": 5,
+   "won": 2,
+   "lost": 3,
+   "units": 3.9259,
+   "cumulative": 2.6413
+  },
+  {
+   "week": 7,
+   "n": 14,
+   "accuracy": 0.5,
+   "mae_margin": 10.8274,
+   "mae_total": 10.0538,
+   "plays": 3,
+   "won": 2,
+   "lost": 1,
+   "units": 0.8895,
+   "cumulative": 3.5308
+  },
+  {
+   "week": 8,
+   "n": 14,
+   "accuracy": 0.6429,
+   "mae_margin": 11.3079,
+   "mae_total": 11.7836,
+   "plays": 3,
+   "won": 3,
+   "lost": 0,
+   "units": 4.6063,
+   "cumulative": 8.1371
+  },
+  {
+   "week": 9,
+   "n": 15,
+   "accuracy": 0.9333,
+   "mae_margin": 9.021,
+   "mae_total": 11.7792,
+   "plays": 7,
+   "won": 0,
+   "lost": 7,
+   "units": -7.0,
+   "cumulative": 1.1371
+  },
+  {
+   "week": 10,
+   "n": 14,
+   "accuracy": 0.7143,
+   "mae_margin": 9.8809,
+   "mae_total": 8.3942,
+   "plays": 9,
+   "won": 5,
+   "lost": 4,
+   "units": 0.6519,
+   "cumulative": 1.789
+  },
+  {
+   "week": 11,
+   "n": 13,
+   "accuracy": 0.6923,
+   "mae_margin": 9.8028,
+   "mae_total": 11.4007,
+   "plays": 9,
+   "won": 3,
+   "lost": 6,
+   "units": -3.276,
+   "cumulative": -1.487
+  },
+  {
+   "week": 12,
+   "n": 16,
+   "accuracy": 0.625,
+   "mae_margin": 7.9632,
+   "mae_total": 12.1398,
+   "plays": 2,
+   "won": 1,
+   "lost": 1,
+   "units": -0.0991,
+   "cumulative": -1.5861
+  },
+  {
+   "week": 13,
+   "n": 14,
+   "accuracy": 0.5,
+   "mae_margin": 10.7291,
+   "mae_total": 11.3752,
+   "plays": 2,
+   "won": 0,
+   "lost": 2,
+   "units": -2.0,
+   "cumulative": -3.5861
+  },
+  {
+   "week": 14,
+   "n": 15,
+   "accuracy": 0.6667,
+   "mae_margin": 10.6605,
+   "mae_total": 12.4677,
+   "plays": 5,
+   "won": 3,
+   "lost": 2,
+   "units": 1.0018,
+   "cumulative": -2.5843
+  },
+  {
+   "week": 15,
+   "n": 16,
+   "accuracy": 0.6,
+   "mae_margin": 8.0082,
+   "mae_total": 8.2467,
+   "plays": 3,
+   "won": 0,
+   "lost": 2,
+   "units": -2.0,
+   "cumulative": -4.5843
+  },
+  {
+   "week": 16,
+   "n": 16,
+   "accuracy": 0.75,
+   "mae_margin": 8.6282,
+   "mae_total": 11.2157,
+   "plays": 9,
+   "won": 5,
+   "lost": 4,
+   "units": 0.2063,
+   "cumulative": -4.3781
+  },
+  {
+   "week": 17,
+   "n": 1,
+   "accuracy": 1.0,
+   "mae_margin": 1.4759,
+   "mae_total": 15.5585,
+   "plays": 0,
+   "won": 0,
+   "lost": 0,
+   "units": 0.0,
+   "cumulative": -4.3781
+  }
+ ],
+ "calibration": {
+  "current": [
+   {
+    "from": 0.5,
+    "to": 0.55,
+    "n": 47,
+    "predicted": 0.5256,
+    "observed": 0.5106,
+    "std_error": 0.0729
+   },
+   {
+    "from": 0.55,
+    "to": 0.6,
+    "n": 55,
+    "predicted": 0.5764,
+    "observed": 0.5091,
+    "std_error": 0.0674
+   },
+   {
+    "from": 0.6,
+    "to": 0.65,
+    "n": 52,
+    "predicted": 0.6226,
+    "observed": 0.6346,
+    "std_error": 0.0668
+   },
+   {
+    "from": 0.65,
+    "to": 0.7,
+    "n": 37,
+    "predicted": 0.6741,
+    "observed": 0.6757,
+    "std_error": 0.077
+   },
+   {
+    "from": 0.7,
+    "to": 0.75,
+    "n": 25,
+    "predicted": 0.7202,
+    "observed": 0.84,
+    "std_error": 0.0733
+   },
+   {
+    "from": 0.75,
+    "to": 0.8,
+    "n": 17,
+    "predicted": 0.7787,
+    "observed": 0.8824,
+    "std_error": 0.0781
+   }
+  ],
+  "history": [
+   {
+    "from": 0.5,
+    "to": 0.55,
+    "n": 290,
+    "predicted": 0.5232,
+    "observed": 0.5069,
+    "std_error": 0.0294
+   },
+   {
+    "from": 0.55,
+    "to": 0.6,
+    "n": 244,
+    "predicted": 0.5731,
+    "observed": 0.6107,
+    "std_error": 0.0312
+   },
+   {
+    "from": 0.6,
+    "to": 0.65,
+    "n": 211,
+    "predicted": 0.6232,
+    "observed": 0.673,
+    "std_error": 0.0323
+   },
+   {
+    "from": 0.65,
+    "to": 0.7,
+    "n": 153,
+    "predicted": 0.6748,
+    "observed": 0.6471,
+    "std_error": 0.0386
+   },
+   {
+    "from": 0.7,
+    "to": 0.75,
+    "n": 115,
+    "predicted": 0.7227,
+    "observed": 0.7217,
+    "std_error": 0.0418
+   },
+   {
+    "from": 0.75,
+    "to": 0.8,
+    "n": 74,
+    "predicted": 0.7684,
+    "observed": 0.7703,
+    "std_error": 0.0489
+   },
+   {
+    "from": 0.8,
+    "to": 0.85,
+    "n": 34,
+    "predicted": 0.8198,
+    "observed": 0.7941,
+    "std_error": 0.0693
+   },
+   {
+    "from": 0.85,
+    "to": 0.9,
+    "n": 15,
+    "predicted": 0.8698,
+    "observed": 1.0,
+    "std_error": 0.0
+   }
+  ],
+  "mean_error": 0.0279
+ },
+ "sigma": {
+  "margin": 12.8518,
+  "total": 13.4491,
+  "n": 1300
+ },
+ "bets": {
+  "current": {
+   "ml": {
+    "PLAY": {
+     "n": 23,
+     "won": 8,
+     "lost": 14,
+     "push": 1,
+     "win_pct": 0.3636,
+     "units": 1.5897,
+     "roi": 0.0691,
+     "roi_error": 0.3614
+    },
+    "AVOID": {
+     "n": 121,
+     "won": 38,
+     "lost": 82,
+     "push": 1,
+     "win_pct": 0.3167,
+     "units": -11.1702,
+     "roi": -0.0923,
+     "roi_error": 0.1348
+    },
+    "PASS": {
+     "n": 97,
+     "won": 47,
+     "lost": 50,
+     "push": 0,
+     "win_pct": 0.4845,
+     "units": -1.5031,
+     "roi": -0.0155,
+     "roi_error": 0.1168
+    }
+   },
+   "spread": {
+    "PLAY": {
+     "n": 22,
+     "won": 10,
+     "lost": 11,
+     "push": 1,
+     "win_pct": 0.4762,
+     "units": -1.7032,
+     "roi": -0.0774,
+     "roi_error": 0.2057
+    },
+    "AVOID": {
+     "n": 109,
+     "won": 47,
+     "lost": 62,
+     "push": 0,
+     "win_pct": 0.4312,
+     "units": -18.7615,
+     "roi": -0.1721,
+     "roi_error": 0.0915
+    },
+    "PASS": {
+     "n": 110,
+     "won": 53,
+     "lost": 53,
+     "push": 4,
+     "win_pct": 0.5,
+     "units": -4.4601,
+     "roi": -0.0405,
+     "roi_error": 0.0901
+    }
+   },
+   "total": {
+    "PLAY": {
+     "n": 35,
+     "won": 16,
+     "lost": 19,
+     "push": 0,
+     "win_pct": 0.4571,
+     "units": -4.2646,
+     "roi": -0.1218,
+     "roi_error": 0.1642
+    },
+    "AVOID": {
+     "n": 122,
+     "won": 55,
+     "lost": 67,
+     "push": 0,
+     "win_pct": 0.4508,
+     "units": -17.2721,
+     "roi": -0.1416,
+     "roi_error": 0.0862
+    },
+    "PASS": {
+     "n": 84,
+     "won": 45,
+     "lost": 39,
+     "push": 0,
+     "win_pct": 0.5357,
+     "units": 2.2654,
+     "roi": 0.027,
+     "roi_error": 0.105
+    }
+   },
+   "all": {
+    "PLAY": {
+     "n": 80,
+     "won": 34,
+     "lost": 44,
+     "push": 2,
+     "win_pct": 0.4359,
+     "units": -4.3781,
+     "roi": -0.0547,
+     "roi_error": 0.1368
+    },
+    "AVOID": {
+     "n": 352,
+     "won": 140,
+     "lost": 211,
+     "push": 1,
+     "win_pct": 0.3989,
+     "units": -47.2038,
+     "roi": -0.1341,
+     "roi_error": 0.0618
+    },
+    "PASS": {
+     "n": 291,
+     "won": 145,
+     "lost": 142,
+     "push": 4,
+     "win_pct": 0.5052,
+     "units": -3.6978,
+     "roi": -0.0127,
+     "roi_error": 0.0598
+    }
+   }
+  },
+  "history": {
+   "ml": {
+    "PLAY": {
+     "n": 215,
+     "won": 71,
+     "lost": 143,
+     "push": 1,
+     "win_pct": 0.3318,
+     "units": -11.5291,
+     "roi": -0.0536,
+     "roi_error": 0.1017
+    },
+    "AVOID": {
+     "n": 354,
+     "won": 103,
+     "lost": 249,
+     "push": 2,
+     "win_pct": 0.2926,
+     "units": -52.4464,
+     "roi": -0.1482,
+     "roi_error": 0.0778
+    },
+    "PASS": {
+     "n": 352,
+     "won": 151,
+     "lost": 199,
+     "push": 2,
+     "win_pct": 0.4314,
+     "units": -24.9417,
+     "roi": -0.0709,
+     "roi_error": 0.0627
+    }
+   },
+   "spread": {
+    "PLAY": {
+     "n": 206,
+     "won": 94,
+     "lost": 108,
+     "push": 4,
+     "win_pct": 0.4653,
+     "units": -21.818,
+     "roi": -0.1059,
+     "roi_error": 0.0662
+    },
+    "AVOID": {
+     "n": 347,
+     "won": 158,
+     "lost": 187,
+     "push": 2,
+     "win_pct": 0.458,
+     "units": -42.8375,
+     "roi": -0.1235,
+     "roi_error": 0.0511
+    },
+    "PASS": {
+     "n": 378,
+     "won": 186,
+     "lost": 185,
+     "push": 7,
+     "win_pct": 0.5013,
+     "units": -15.1844,
+     "roi": -0.0402,
+     "roi_error": 0.0488
+    }
+   },
+   "total": {
+    "PLAY": {
+     "n": 233,
+     "won": 111,
+     "lost": 121,
+     "push": 1,
+     "win_pct": 0.4784,
+     "units": -19.9383,
+     "roi": -0.0856,
+     "roi_error": 0.0625
+    },
+    "AVOID": {
+     "n": 313,
+     "won": 137,
+     "lost": 174,
+     "push": 2,
+     "win_pct": 0.4405,
+     "units": -49.7986,
+     "roi": -0.1591,
+     "roi_error": 0.0534
+    },
+    "PASS": {
+     "n": 386,
+     "won": 195,
+     "lost": 188,
+     "push": 3,
+     "win_pct": 0.5091,
+     "units": -10.7179,
+     "roi": -0.0278,
+     "roi_error": 0.0485
+    }
+   },
+   "all": {
+    "PLAY": {
+     "n": 654,
+     "won": 276,
+     "lost": 372,
+     "push": 6,
+     "win_pct": 0.4259,
+     "units": -53.2855,
+     "roi": -0.0815,
+     "roi_error": 0.0452
+    },
+    "AVOID": {
+     "n": 1014,
+     "won": 398,
+     "lost": 610,
+     "push": 6,
+     "win_pct": 0.3948,
+     "units": -145.0825,
+     "roi": -0.1431,
+     "roi_error": 0.0362
+    },
+    "PASS": {
+     "n": 1116,
+     "won": 532,
+     "lost": 572,
+     "push": 12,
+     "win_pct": 0.4819,
+     "units": -50.844,
+     "roi": -0.0456,
+     "roi_error": 0.0307
+    }
+   }
+  },
+  "seasons_with_lines": [
+   2021,
+   2022,
+   2023,
+   2025,
+   2026
+  ],
+  "note": "Flat one-unit bets against the DraftKings/consensus closing line from ESPN."
+ },
+ "rules": {
+  "edge_min": 0.05,
+  "kelly_fraction": 0.25,
+  "stake_cap": 0.02,
+  "gap_margin": 4.0,
+  "gap_total": 4.0,
+  "move_spread": 1.0,
+  "move_total": 3.0,
+  "min_games": 3
+ },
+ "prototype_reference": null
+}
